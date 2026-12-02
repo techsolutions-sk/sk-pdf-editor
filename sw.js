@@ -12,7 +12,6 @@ self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET') return;
   const url = new URL(r.url);
-  if (url.pathname.includes('/downloads/') || url.pathname.endsWith('update.json')) return; // never cache installers
   const isPage = r.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('.html') || url.pathname.endsWith('manifest.json');
   if (isPage) {
     // Network first: new versions appear as soon as the app opens online.

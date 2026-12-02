@@ -13,7 +13,5 @@ Free offline PDF editor for Windows – English, தமிழ், हिन्�
 - Password-protected PDFs; your files never leave your computer
 
 Microsoft Store: https://apps.microsoft.com/detail/9P9X9XTVZW2H
-Windows installer: https://techsolutions-sk.github.io/sk-pdf-editor/downloads/SK-PDF-Editor-Setup.exe
-Portable (no install): https://techsolutions-sk.github.io/sk-pdf-editor/downloads/SK-PDF-Editor-Portable.zip
-Online app: https://techsolutions-sk.github.io/sk-pdf-editor/
+Windows installer: see Releases.
 Uses pdf.js (Mozilla, Apache-2.0), pdf-lib (MIT), JSZip (MIT) and Tesseract.js for OCR (Apache-2.0).
