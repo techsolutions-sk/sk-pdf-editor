@@ -1,0 +1,6 @@
+{
+  "version": "2.0.0",
+  "setup": "https://techsolutions-sk.github.io/sk-pdf-editor/downloads/SK-PDF-Editor-Setup.exe",
+  "portable": "https://techsolutions-sk.github.io/sk-pdf-editor/downloads/SK-PDF-Editor-Portable.zip",
+  "notes": "SK PDF Editor 2.0.0 by Tech Solutions SK"
+}
